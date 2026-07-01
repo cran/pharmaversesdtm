@@ -49,12 +49,15 @@ ECGINT
 EG
 EGTEST
 EGTESTCD
+Elecsys
 EOS
 EOSLE
 Ery
 FATEST
 FATESTCD
 FOCID
+Foveal
+GAFLOC
 GCIG
 GGT
 GLUC
@@ -79,7 +82,6 @@ ISTEST
 ISTESTCD
 Immunogenicity
 Intraocular
-JSON
 Kangjie
 Kumari
 LAMZ
@@ -93,6 +95,7 @@ LPERP
 LYM
 LYMLE
 Laterality
+Lugano
 Lumipulse
 MACROCY
 MBTEST
@@ -130,6 +133,7 @@ PCTEST
 PCTESTCD
 PCWG
 PHOS
+Phosphorylated
 POIKILO
 POLYCHR
 PPTEST
@@ -155,7 +159,6 @@ RECIST
 RENALCL
 RSTEST
 RSTESTCD
-Recode
 Retinopathy
 Rohan
 SCTEST

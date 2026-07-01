@@ -1,3 +1,18 @@
+# pharmaversesdtm 1.5.0
+
+## New Features
+
+- Updated `oe_ophtha` to include new tests applicable for Geographic atrophy (GA) indication. (#247)
+
+- Added `rs_onco_lymphoma` RS domain dataset for lymphoma studies using Lugano
+  2014 response criteria. (#235)
+
+- Added pTau-181 to `lb_neuro`. (#244)
+
+## Documentation
+
+- Added the link for "Preview SDTM vignette" in `README.md`. (#242)
+
 # pharmaversesdtm 1.4.1
 
 ## Documentation
