@@ -24,6 +24,7 @@ BRTHDTC
 Basophils
 Biospecimen
 CDISC
+CDR
 CHGB
 CHOL
 CICD
@@ -49,13 +50,15 @@ ECGINT
 EG
 EGTEST
 EGTESTCD
-Elecsys
 EOS
 EOSLE
+Elecsys
 Ery
 FATEST
 FATESTCD
 FOCID
+FTTEST
+FTTESTCD
 Foveal
 GAFLOC
 GCIG
@@ -108,6 +111,8 @@ MCV
 MH
 MICROCY
 MICROSUS
+MMS
+MMSE
 MONOLE
 MSTEST
 MSTESTCD
@@ -133,7 +138,6 @@ PCTEST
 PCTESTCD
 PCWG
 PHOS
-Phosphorylated
 POIKILO
 POLYCHR
 PPTEST
@@ -145,6 +149,7 @@ PTAU
 Pharmacokinetic
 Pharmaverse
 Phosphatase
+Phosphorylated
 Poikilocytes
 Polychromasia
 Pooja
@@ -157,6 +162,7 @@ RCAMINT
 README
 RECIST
 RENALCL
+RSALL
 RSTEST
 RSTESTCD
 Retinopathy
